@@ -1,0 +1,8 @@
+50000 games, 216446 rounds, seed 42, end at ≥66
+ #  Strategy          Win share  Outright   Shared  Avg score  Avg win score
+ 1  random               28.76%     13971      822      51.75          35.20
+ 2  largest              28.04%     13592      867      50.63          36.62
+ 3  smallest             22.24%     10780      687      55.92          35.07
+ 4  second-smallest      20.96%     10162      639      57.06          35.33
+Ties split win credit. Lower scores are better.
+Replay game 1 with swift run -c release Vigyazz6 --replay 1 --seed 42 --threshold 66 --strategies smallest,largest,second-smallest,random

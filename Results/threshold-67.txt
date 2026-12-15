@@ -1,0 +1,14 @@
+50000 games, 149394 rounds, seed 42, end at ≥67
+ #  Strategy          Win share  Outright   Shared  Avg score  Avg win score
+ 1  monte-carlo          22.39%     10719      968      33.10          16.27
+ 2  largest              19.29%      9216      873      34.80          16.56
+ 3  closest              12.91%      6124      666      39.16          17.30
+ 4  cheap-reset          11.17%      5280      627      40.82          17.69
+ 5  second-largest        9.92%      4678      572      41.50          18.06
+ 6  shortest              8.95%      4244      474      44.21          17.43
+ 7  greedy                6.57%      3107      371      47.75          17.91
+ 8  random                3.71%      1730      254      52.06          19.55
+ 9  smallest              3.03%      1416      203      54.21          18.92
+10  second-smallest       2.06%       943      174      58.28          19.12
+Ties split win credit. Lower scores are better.
+Replay game 1 with swift run -c release Vigyazz6 --replay 1 --seed 42 --threshold 67 --strategies smallest,largest,second-smallest,second-largest,random,greedy,closest,shortest,cheap-reset,monte-carlo
